@@ -176,3 +176,6 @@ request is captured to `debug-last-request.json` for offline analysis.
   9s) then replies "On it…" and delivers the answer on your next utterance — even
   across session boundaries, via a short-lived bucket keyed by user ID.
 - Manual start — no Windows service yet.
+
+---
+*This project was developed with AI assistance: OpenCode (Qwen4 35B A3B UD).*
