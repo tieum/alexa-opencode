@@ -1,0 +1,8 @@
+# Local config with real secrets — copy config.example.json instead
+config.json
+
+# Logs and diagnostic dumps (contain funnel URL / appId)
+server.log
+debug-*.json
+
+node_modules/

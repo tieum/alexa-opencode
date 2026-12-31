@@ -1,0 +1,16 @@
+{
+  "port": 8787,
+  "applicationId": "amzn1.ask.skill.YOUR-SKILL-ID",
+  "answerTimeoutMs": 9000,
+  "sessionIdleMs": 300000,
+  "verifySignature": true,
+  "signatureStrict": true,
+  "useApl": false,
+  "screenMode": "apl",
+  "aplMode": "full",
+  "pollIntervalMs": 700,
+  "elicitQuery": false,
+  "workspaceDir": "C:\\Users\\you",
+  "publicBaseUrl": "https://your-machine.your-tailnet.ts.net",
+  "webhookSecret": "CHANGE-ME-long-random-string"
+}
