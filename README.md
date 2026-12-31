@@ -7,6 +7,8 @@ This instance is configured for French (fr-FR), but nothing hardcodes the langua
 
 ## Architecture
 
+![AlexaOpenCode — diagramme de flux](docs/alexa-opencode-flow.png)
+
 ```
 Echo Show → Alexa Cloud → Tailscale Funnel (HTTPS)
   → Bun proxy :8787 /alexa/webhook
